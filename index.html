@@ -112,8 +112,26 @@
         }
         .ad-size-468x60 { min-height: 60px; width: 468px; max-width: 100%;}
     </style>
+
+    <meta name="description" content="ঈদ মোবারক! আপনার নাম দিয়ে সুন্দর ঈদ শুভেচ্ছা কার্ড তৈরি করে বন্ধুদের সাথে শেয়ার করুন।">
+    <meta property="og:title" content="ঈদ মোবারক শুভেচ্ছা">
+    <meta property="og:description" content="আপনার নাম দিয়ে ঈদ শুভেচ্ছা তৈরি করে শেয়ার করুন।">
+    <meta property="og:type" content="website">
+    <meta name="theme-color" content="#063d2e">
+    <style>
+      /* 2026 refresh: attractive, banner-only */
+      body{background:radial-gradient(900px 500px at 50% -10%,#147a5c 0%,transparent 60%),linear-gradient(160deg,#04291f,#075e46 55%,#03231a)!important}
+      .container{border:1px solid rgba(255,215,0,.55)!important;border-radius:22px!important;box-shadow:0 18px 50px rgba(0,0,0,.45),0 0 0 6px rgba(255,215,0,.06)!important;backdrop-filter:blur(6px)}
+      .eid-crescent{width:54px;height:54px;border-radius:50%;box-shadow:14px 6px 0 0 #ffd700;transform:rotate(-24deg);margin:18px auto 4px;position:relative;z-index:2;animation:eidFloat 3.2s ease-in-out infinite}
+      @keyframes eidFloat{0%,100%{transform:rotate(-24deg) translateY(0)}50%{transform:rotate(-24deg) translateY(-7px)}}
+      @media (prefers-reduced-motion:reduce){.eid-crescent{animation:none}}
+      .eid-banner-slot{margin:18px auto;padding:8px 6px 10px;max-width:500px;width:94%;text-align:center;position:relative;z-index:2}
+      .eid-banner-label{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.72);margin-bottom:6px}
+      .eid-banner-slot iframe{max-width:100%}
+    </style>
 </head>
 <body>
+    <div class="eid-crescent" aria-hidden="true"></div>
     <div id="fireworks-container"></div>
 
     <div class="container">
@@ -135,20 +153,15 @@
         <p class="footer-credit">Eid Mubarak Card Generator © <span id="currentYear"></span></p>
     </div>
 
-    <!-- Adsterra Banner 468x60 -->
+    <!-- Adsterra banner only (468x60). No popunder/interstitial/social-bar. -->
+    <div class="eid-banner-slot"><span class="eid-banner-label">বিজ্ঞাপন · Ad</span>
     <div class="ad-placeholder-container ad-size-468x60">
         <script type="text/javascript">
             atOptions = { 'key' : '1eb002b81361b30fa84b6007bc6fad09', 'format' : 'iframe', 'height' : 60, 'width' : 468, 'params' : {} };
         </script>
         <script type="text/javascript" src="//genuinelyunacceptableweep.com/1eb002b81361b30fa84b6007bc6fad09/invoke.js" async></script>
-    </div>
-
-    <!-- Advertica Banner 468x60 -->
-    <div class="ad-placeholder-container ad-size-468x60">
-        <ins style="width: 468px;height:60px" data-width="468" data-height="60" class="kb834c675d4" data-domain="//bcyxwn.click" data-affquery="/dfdef6a08e830aacbbf7/b834c675d4/?placementName=default"><script src="//bcyxwn.click/js/responsive.js" async></script></ins>
-    </div>
-
-    <script src="https://cdn.jsdelivr.net/npm/fireworks-js@latest/dist/fireworks.min.js"></script>
+    </div></div>
+<script src="https://cdn.jsdelivr.net/npm/fireworks-js@latest/dist/fireworks.min.js"></script>
     <script>
         document.addEventListener('DOMContentLoaded', () => {
             const nameInput = document.getElementById('nameInput');
@@ -245,6 +258,5 @@
             });
         });
     </script>
-    <script type='text/javascript' src='//genuinelyunacceptableweep.com/0e/cc/d2/0eccd24634e66d44bf31597e2479d3aa.js' async></script>
 </body>
 </html>
